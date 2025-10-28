@@ -1,0 +1,54 @@
+.NoteList {
+  padding: 1rem;
+}
+
+.NoteItem {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background-color: #f8fafc;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.NoteItem:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.NoteContent {
+  flex-grow: 1;
+  margin-right: 1rem;
+}
+
+.EditButton, .DeleteButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.EditButton {
+  color: #3b82f6; /* Blue */
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.EditButton:hover {
+  background-color: rgba(59, 130, 246, 0.2);
+}
+
+.DeleteButton {
+  color: #ef4444; /* Red */
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.DeleteButton:hover {
+  background-color: rgba(239, 68, 0.2);
+}
